@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-01 13:00:56 JST",
+  "fetched_at": "2026-12-02 07:28:27 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 21158,
+    "followers": 21168,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2326f-6578-73a7-8c38-f3ce5f0105c4",
+        "title": "ローション滑り台をやる",
+        "date": "2026-12-02",
+        "duration": "5:28:55",
+        "category": "Just Chatting",
+        "url": "https://kick.com/hidonna/videos/01a2326f-6578-73a7-8c38-f3ce5f0105c4",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2326f-6578-73a7-8c38-f3ce5f0105c4/thumbnails/9867500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaw9DFBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzI2Zi02NTc4LTczYTctOGMzOC1mM2NlNWYwMTA1YzQvdGh1bWJuYWlscwahAGw5ODY3NTAwLmpwZWcZATmBY0dFVFhAa8A8FVP0DTdX7rZbBNQiri2RjQ6HFv8_6_0jt9hNr6rKSH7c2zLgTT_brgLCFVtioCJrOMDZFAC_tBg5TQ36dA"
+      },
       {
         "id": "01a22d11-d890-740c-9667-a47ade7b89fe",
         "title": "ギネスヘアと髪染めとハイヒールおかま",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/hidonna/videos/01a22804-4068-787c-8068-ede447fa6736",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a22804-4068-787c-8068-ede447fa6736/thumbnails/10330000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaawyb5xkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMjgwNC00MDY4LTc4N2MtODA2OC1lZGU0NDdmYTY3MzYvdGh1bWJuYWlscwahAG0xMDMzMDAwMC5qcGVnGQE5gWNHRVRYQDsMDwRXllrX5v_aJTztoZBbJjofsMpMDajIEZ20I1SoXDLDLqWRHz-70GBFxNr0tTCWxD9RM59iE1UCskfdN8Q"
-      },
-      {
-        "id": "01a21d9e-9d80-751d-b226-2e4b178a1b2e",
-        "title": "自称ジャニーズと言う男と会う",
-        "date": "2026-11-28",
-        "duration": "5:22:45",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a21d9e-9d80-751d-b226-2e4b178a1b2e",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a21d9e-9d80-751d-b226-2e4b178a1b2e/thumbnails/9682500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaawntdRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMWQ5ZS05ZDgwLTc1MWQtYjIyNi0yZTRiMTc4YTFiMmUvdGh1bWJuYWlscwahAGw5NjgyNTAwLmpwZWcZATmBY0dFVFhAbvKBSenCBh0hQKC1B4y4o5AigB13yG0jNeT1SIK1YNOY4y7t5QOh8wFsDxSB0Ld1U9e_X-XrgDBUcrqScUf_Gw"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58067,
+    "followers": 58066,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -97,31 +97,31 @@
     "url": "https://twitcasting.tv/hid0nna",
     "movies": [
       {
-        "id": "843548789",
-        "title": "悩み相談凸待ち / ヒドンナクリニック",
-        "date": "2026-11-30 21:04",
-        "duration": "3:21:41",
-        "views": 5852,
-        "url": "https://twitcasting.tv/hid0nna/movie/843548789",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/75/88/32478875-1.jpg?__t=1796052429"
+        "id": "843594465",
+        "title": "モイ！iPhoneからキャス配信中 - / 無人の韓国雑貨屋さんに行く",
+        "date": "2026-12-02 00:07",
+        "duration": "1:22:15",
+        "views": 2988,
+        "url": "https://twitcasting.tv/hid0nna/movie/843594465",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/e1/3a/32483ae1-1.jpg?__t=1796142608"
       },
       {
-        "id": "843512863",
-        "title": "今日はツイキャスです　 / 巨大カレーライスを作る",
-        "date": "2026-11-29 21:06",
-        "duration": "3:48:54",
-        "views": 6740,
-        "url": "https://twitcasting.tv/hid0nna/movie/843512863",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/1f/fc/3246fc1f-1.jpg?__t=1795967769"
-      },
-      {
-        "id": "843219267",
-        "title": "金爆　最終日 / 初金爆　優勝するわよ",
-        "date": "2026-11-21 22:14",
+        "id": "843594182",
+        "title": "モイ！iPhoneからキャス配信中 - / 無人の韓国雑貨屋さんに行く",
+        "date": "2026-12-02 00:01",
         "duration": "",
-        "views": 1,
-        "url": "https://twitcasting.tv/hid0nna/movie/843219267",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/43/81/32428143-1.jpg"
+        "views": 583,
+        "url": "https://twitcasting.tv/hid0nna/movie/843594182",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/c6/39/324839c6-1.jpg?__t=1796137690"
+      },
+      {
+        "id": "843585082",
+        "title": "はい、今日もツイキャスやりますよ / 無人の韓国雑貨屋さんに行く",
+        "date": "2026-12-01 21:00",
+        "duration": "",
+        "views": 4685,
+        "url": "https://twitcasting.tv/hid0nna/movie/843585082",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/3a/16/3248163a-1.jpg?__t=1796137330"
       }
     ],
     "status_ok": true
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 4944
+        "views": 4955
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44467
+        "views": 44482
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6039
+        "views": 6048
       }
     ],
     "status_ok": true
