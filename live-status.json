@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-02 07:28:27 JST",
+  "fetched_at": "2026-12-03 02:45:57 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "高圧洗浄と自主映画を見ましょう",
+    "viewers": 860,
+    "category": "Just Chatting",
     "thumbnail": "",
-    "followers": 21168,
+    "followers": 21175,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58066,
+    "followers": 58057,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -88,7 +88,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "supporters": "2.2k",
+    "supporters": "2.3k",
     "level": 40,
     "name": "HIDONNA",
     "screen_id": "@hid0nna",
@@ -97,31 +97,31 @@
     "url": "https://twitcasting.tv/hid0nna",
     "movies": [
       {
-        "id": "843594465",
-        "title": "モイ！iPhoneからキャス配信中 - / 無人の韓国雑貨屋さんに行く",
-        "date": "2026-12-02 00:07",
-        "duration": "1:22:15",
-        "views": 2988,
-        "url": "https://twitcasting.tv/hid0nna/movie/843594465",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/e1/3a/32483ae1-1.jpg?__t=1796142608"
+        "id": "843635761",
+        "title": "すき家チャレンジ / すき家の全トッピングチャレンジを一緒にやらない？",
+        "date": "2026-12-03 00:32",
+        "duration": "",
+        "views": 1715,
+        "url": "https://twitcasting.tv/hid0nna/movie/843635761",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/31/dc/3248dc31-1.jpg?__t=1796228348"
       },
       {
-        "id": "843594182",
-        "title": "モイ！iPhoneからキャス配信中 - / 無人の韓国雑貨屋さんに行く",
-        "date": "2026-12-02 00:01",
-        "duration": "",
-        "views": 583,
-        "url": "https://twitcasting.tv/hid0nna/movie/843594182",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/c6/39/324839c6-1.jpg?__t=1796137690"
+        "id": "843635631",
+        "title": "モイ！iPhoneからキャス配信中 - / すき家の全トッピングチャレンジを一緒にやらない？",
+        "date": "2026-12-03 00:29",
+        "duration": "03:14",
+        "views": 535,
+        "url": "https://twitcasting.tv/hid0nna/movie/843635631",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/af/db/3248dbaf-1.jpg"
       },
       {
-        "id": "843585082",
-        "title": "はい、今日もツイキャスやりますよ / 無人の韓国雑貨屋さんに行く",
-        "date": "2026-12-01 21:00",
+        "id": "843628934",
+        "title": "帰ってきました\n / すき家の全トッピングチャレンジを一緒にやらない？",
+        "date": "2026-12-02 22:36",
         "duration": "",
-        "views": 4685,
-        "url": "https://twitcasting.tv/hid0nna/movie/843585082",
-        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image158_1/3a/16/3248163a-1.jpg?__t=1796137330"
+        "views": 3081,
+        "url": "https://twitcasting.tv/hid0nna/movie/843628934",
+        "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/86/c1/3248c186-1.jpg?__t=1796225349"
       }
     ],
     "status_ok": true
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 4955
+        "views": 4966
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44482
+        "views": 44499
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6048
+        "views": 6056
       }
     ],
     "status_ok": true
@@ -167,6 +167,13 @@
     "channel_name": "ヒドンナちゃんねる",
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
+      {
+        "id": "VPAgJS08VlU",
+        "title": "あんのん君と真冬の屋外プールでガチシンクロで大熱演...！",
+        "published": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=VPAgJS08VlU",
+        "thumbnail": "https://i.ytimg.com/vi/VPAgJS08VlU/hqdefault.jpg"
+      },
       {
         "id": "7q-eR-x65q0",
         "title": "【心霊配信】パ二ちゃんと深夜の心霊スポットで大パニック！？",
@@ -180,13 +187,6 @@
         "published": "2026-11-25",
         "url": "https://www.youtube.com/watch?v=uC5mbL5b3ZQ",
         "thumbnail": "https://i.ytimg.com/vi/uC5mbL5b3ZQ/hqdefault.jpg"
-      },
-      {
-        "id": "I7eLLRDpNFc",
-        "title": "ヒドンナお一人サスペンス劇場　エンドロールver.",
-        "published": "2026-07-09",
-        "url": "https://www.youtube.com/watch?v=I7eLLRDpNFc",
-        "thumbnail": "https://i.ytimg.com/vi/I7eLLRDpNFc/hqdefault.jpg"
       }
     ],
     "status_ok": true
