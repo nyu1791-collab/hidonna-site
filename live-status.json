@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-04 18:55:02 JST",
+  "fetched_at": "2026-12-05 03:38:11 JST",
   "kick": {
-    "is_live": true,
-    "title": "キッカーズメンバーと下呂温泉",
-    "viewers": 1649,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21315,
+    "followers": 21374,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a23f8b-1810-73a8-ad39-59c71b384dd1",
+        "title": "キッカーズメンバーと下呂温泉",
+        "date": "2026-12-04",
+        "duration": "8:34:06",
+        "category": "Just Chatting",
+        "url": "https://kick.com/hidonna/videos/01a23f8b-1810-73a8-ad39-59c71b384dd1",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a23f8b-1810-73a8-ad39-59c71b384dd1/thumbnails/15424000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxLJjBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyM2Y4Yi0xODEwLTczYTgtYWQzOS01OWM3MWIzODRkZDEvdGh1bWJuYWlscwahAG0xNTQyNDAwMC5qcGVnGQE5gWNHRVRYQBLZQbMQmPdXLVkLe5O2n3wBu6PYgbciiz8NyQ4_PdmbgaSGnAjauKSoikxd8miowTEJePLfDlfqsPHsqhC6AkA"
+      },
       {
         "id": "01a23be5-ddd0-724e-afbd-69b35c1a5b33",
         "title": "心霊スポットでこっくりさんをやってみるからみてて",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a2378e-1c70-7c4f-a73f-5702904d46ae",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2378e-1c70-7c4f-a73f-5702904d46ae/thumbnails/10094500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxCUZxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzc4ZS0xYzcwLTdjNGYtYTczZi01NzAyOTA0ZDQ2YWUvdGh1bWJuYWlscwahAG0xMDA5NDUwMC5qcGVnGQE5gWNHRVRYQBYAEuD-2y8cs5MWjfI-skXWRkbrPTK01u97T2ZVUw3aJXHM_WT2z3405_80AwmdbnU5PN6SwyLCd2IVb-Hgq88"
-      },
-      {
-        "id": "01a2326f-6578-73a7-8c38-f3ce5f0105c4",
-        "title": "ローション滑り台をやる",
-        "date": "2026-12-02",
-        "duration": "5:28:55",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a2326f-6578-73a7-8c38-f3ce5f0105c4",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2326f-6578-73a7-8c38-f3ce5f0105c4/thumbnails/9867500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaw9DFBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzI2Zi02NTc4LTczYTctOGMzOC1mM2NlNWYwMTA1YzQvdGh1bWJuYWlscwahAGw5ODY3NTAwLmpwZWcZATmBY0dFVFhAa8A8FVP0DTdX7rZbBNQiri2RjQ6HFv8_6_0jt9hNr6rKSH7c2zLgTT_brgLCFVtioCJrOMDZFAC_tBg5TQ36dA"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58047,
+    "followers": 58043,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 4987
+        "views": 4991
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44532
+        "views": 44536
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6077
+        "views": 6081
       }
     ],
     "status_ok": true
