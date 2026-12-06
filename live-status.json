@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-07 01:19:49 JST",
+  "fetched_at": "2026-12-07 07:50:11 JST",
   "kick": {
-    "is_live": true,
-    "title": "今からタイに行く、高額一番くじをやる",
-    "viewers": 1452,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21393,
+    "followers": 21413,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a24b38-3300-7bc1-a430-db1ab7449dca",
+        "title": "今からタイに行く、高額一番くじをやる",
+        "date": "2026-12-06",
+        "duration": "10:03:04",
+        "category": "Just Chatting",
+        "url": "https://kick.com/hidonna/videos/01a24b38-3300-7bc1-a430-db1ab7449dca",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a24b38-3300-7bc1-a430-db1ab7449dca/thumbnails/18093000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxXbnRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNGIzOC0zMzAwLTdiYzEtYTQzMC1kYjFhYjc0NDlkY2EvdGh1bWJuYWlscwahAG0xODA5MzAwMC5qcGVnGQE5gWNHRVRYQD8uPAsBxepb17iIId0HvA-HVx_2lv5pK30FcuTOT3-XlRgO42zXVkURe5VTzAuvqA0hIUnMiqVE_mTruhr2ibc"
+      },
       {
         "id": "01a23f8b-1810-73a8-ad39-59c71b384dd1",
         "title": "キッカーズメンバーと下呂温泉",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a23be5-ddd0-724e-afbd-69b35c1a5b33",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a23be5-ddd0-724e-afbd-69b35c1a5b33/thumbnails/10547500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxG0ihkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyM2JlNS1kZGQwLTcyNGUtYWZiZC02OWIzNWMxYTViMzMvdGh1bWJuYWlscwahAG0xMDU0NzUwMC5qcGVnGQE5gWNHRVRYQLcclCreuycLlHGKeXtdpBjs4N2rNvfZoaYQ5LSIYvrQHuRBaGW-JIwBTmEQ-lh6tJyHmmaLu0sMuQaSbQrbxWk"
-      },
-      {
-        "id": "01a2378e-1c70-7c4f-a73f-5702904d46ae",
-        "title": "高圧洗浄と自主映画を見ましょう",
-        "date": "2026-12-03",
-        "duration": "5:36:29",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a2378e-1c70-7c4f-a73f-5702904d46ae",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2378e-1c70-7c4f-a73f-5702904d46ae/thumbnails/10094500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxCUZxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyMzc4ZS0xYzcwLTdjNGYtYTczZi01NzAyOTA0ZDQ2YWUvdGh1bWJuYWlscwahAG0xMDA5NDUwMC5qcGVnGQE5gWNHRVRYQBYAEuD-2y8cs5MWjfI-skXWRkbrPTK01u97T2ZVUw3aJXHM_WT2z3405_80AwmdbnU5PN6SwyLCd2IVb-Hgq88"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58036,
+    "followers": 58035,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5031
+        "views": 5033
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44584
+        "views": 44587
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6117
+        "views": 6119
       }
     ],
     "status_ok": true
