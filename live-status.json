@@ -1,17 +1,35 @@
 {
-  "fetched_at": "2026-12-10 12:41:38 JST",
+  "fetched_at": "2026-12-11 03:57:50 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 21615,
+    "followers": 21648,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a26082-b708-7059-9b92-9d8b8aab3910",
+        "title": "バンコク最終日　さようなら",
+        "date": "2026-12-11",
+        "duration": "2:49:23",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a26082-b708-7059-9b92-9d8b8aab3910",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a26082-b708-7059-9b92-9d8b8aab3910/thumbnails/5081500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxrpTRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjA4Mi1iNzA4LTcwNTktOWI5Mi05ZDhiOGFhYjM5MTAvdGh1bWJuYWlscwahAGw1MDgxNTAwLmpwZWcZATmBY0dFVFhAMYcu5kctp10QIo9GWn1GA0OQED_13i6XbfwDjvVApSxbUJsXnS1QbVhD_9nxkzKkbPH0mgDkUE6ekJf5JxKaUQ"
+      },
+      {
+        "id": "01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa",
+        "title": "バンコク最終日　タイの遊園地にいく",
+        "date": "2026-12-10",
+        "duration": "6:16:57",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa/thumbnails/11308500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxqI8RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNWU0Yy01YWMwLTdmYjMtYTVkZC01NWUxZjM4MDg0ZmEvdGh1bWJuYWlscwahAG0xMTMwODUwMC5qcGVnGQE5gWNHRVRYQOtgE5rGsCExQteiJE-l0H4bOO4n0yrY6DotzVbhJO7DBacctxnHaa4fexR-GbCCEnBej95yclWhykFzfwFZMHI"
+      },
       {
         "id": "01a25b96-08a8-7a0e-b80a-f2943b3c3abd",
         "title": "バンコク3日目　男を買いに行く",
@@ -20,24 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a25b96-08a8-7a0e-b80a-f2943b3c3abd",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a25b96-08a8-7a0e-b80a-f2943b3c3abd/thumbnails/9473500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxnI4RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNWI5Ni0wOGE4LTdhMGUtYjgwYS1mMjk0M2IzYzNhYmQvdGh1bWJuYWlscwahAGw5NDczNTAwLmpwZWcZATmBY0dFVFhA5GMHb45Q89RRWdTjKzYRB7GQ6aqQhQSJ-G-2LYRaMKq4QAoWt8U-91to8Ts7uLQCfYa584bsta5nBFmR5Nbpog"
-      },
-      {
-        "id": "01a25912-9600-712d-9d40-06b4fd0d1b7f",
-        "title": "バンコク3日目　象と虎に会いにいく",
-        "date": "2026-12-09",
-        "duration": "6:37:19",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a25912-9600-712d-9d40-06b4fd0d1b7f",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a25912-9600-712d-9d40-06b4fd0d1b7f/thumbnails/11919500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxk3PxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNTkxMi05NjAwLTcxMmQtOWQ0MC0wNmI0ZmQwZDFiN2YvdGh1bWJuYWlscwahAG0xMTkxOTUwMC5qcGVnGQE5gWNHRVRYQGjJAig7SW1Z49lPdsF1xCheLIVd7PTUgA-UQAmi2wXtrs06vmFkOci3Y8rV49CjvURkOgp5lTzNJ-MZs9vHF-A"
-      },
-      {
-        "id": "01a2566c-af08-78b2-88cb-1aebd890af9f",
-        "title": "タイのバンコク2日目！！ゲイタウンと女装してナンパ待ちをしてみる",
-        "date": "2026-12-09",
-        "duration": "5:01:33",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a2566c-af08-78b2-88cb-1aebd890af9f",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2566c-af08-78b2-88cb-1aebd890af9f/thumbnails/9046500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxhzQxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNTY2Yy1hZjA4LTc4YjItODhjYi0xYWViZDg5MGFmOWYvdGh1bWJuYWlscwahAGw5MDQ2NTAwLmpwZWcZATmBY0dFVFhA4DVy5-TAOEJ_xlTBIYU9T1J-3e3BcEWXcNLrgAhhap-FW96-UN7eR51K6FdTXpR_l3MJaMbfTvPMR3IRzxtZmw"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58162,
+    "followers": 58178,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5098
+        "views": 5112
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44667
+        "views": 44688
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6179
+        "views": 6194
       }
     ],
     "status_ok": true
