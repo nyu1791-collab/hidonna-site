@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-09 21:41:01 JST",
+  "fetched_at": "2026-12-10 12:41:38 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 21600,
+    "followers": 21615,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a25b96-08a8-7a0e-b80a-f2943b3c3abd",
+        "title": "バンコク3日目　男を買いに行く",
+        "date": "2026-12-10",
+        "duration": "5:15:45",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a25b96-08a8-7a0e-b80a-f2943b3c3abd",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a25b96-08a8-7a0e-b80a-f2943b3c3abd/thumbnails/9473500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxnI4RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNWI5Ni0wOGE4LTdhMGUtYjgwYS1mMjk0M2IzYzNhYmQvdGh1bWJuYWlscwahAGw5NDczNTAwLmpwZWcZATmBY0dFVFhA5GMHb45Q89RRWdTjKzYRB7GQ6aqQhQSJ-G-2LYRaMKq4QAoWt8U-91to8Ts7uLQCfYa584bsta5nBFmR5Nbpog"
+      },
       {
         "id": "01a25912-9600-712d-9d40-06b4fd0d1b7f",
         "title": "バンコク3日目　象と虎に会いにいく",
@@ -29,29 +38,20 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a2566c-af08-78b2-88cb-1aebd890af9f",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2566c-af08-78b2-88cb-1aebd890af9f/thumbnails/9046500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxhzQxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNTY2Yy1hZjA4LTc4YjItODhjYi0xYWViZDg5MGFmOWYvdGh1bWJuYWlscwahAGw5MDQ2NTAwLmpwZWcZATmBY0dFVFhA4DVy5-TAOEJ_xlTBIYU9T1J-3e3BcEWXcNLrgAhhap-FW96-UN7eR51K6FdTXpR_l3MJaMbfTvPMR3IRzxtZmw"
-      },
-      {
-        "id": "01a2543f-4f88-7e52-926f-a07425777ae8",
-        "title": "タイのバンコク2日目！！民族衣装と高いタワー、買い物にいく",
-        "date": "2026-12-08",
-        "duration": "5:52:47",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a2543f-4f88-7e52-926f-a07425777ae8",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2543f-4f88-7e52-926f-a07425777ae8/thumbnails/10583500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxfwmRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNTQzZi00Zjg4LTdlNTItOTI2Zi1hMDc0MjU3NzdhZTgvdGh1bWJuYWlscwahAG0xMDU4MzUwMC5qcGVnGQE5gWNHRVRYQKOR1ctqQ88VTJCixux5CYgz4o-zbw2AVqjfHuPcSC_qiCqir2AWAbJf_0vc1_EKICunDGceY_WS-uryk6a_4PI"
       }
     ],
     "status_ok": true
   },
   "whowatch": {
-    "is_live": true,
-    "title": "【聖杯22時】タイのデパートにいく",
-    "viewers": 382,
-    "thumbnail": "https://archive-s3.whowatch.tv/9n6PGujzYjHZ/6AaDlT0dsdhL/F0i3CxTw6iIH/composite/media/latest_thumbnail/640x352/thumb.jpg?s=ENnDnW6J2aFU0oLA3CRmZw&t=1796906453&",
-    "followers": 58153,
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "thumbnail": "",
+    "followers": 58162,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
-    "url": "https://whowatch.tv/viewer/78400070",
+    "url": "https://whowatch.tv/profile/t:hid0nna",
     "archives": [
       {
         "id": "77643976",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5082
+        "views": 5098
       },
       {
         "id": "2123338454012666358",
@@ -146,9 +146,9 @@
         "date": "2026-11-19 17:51",
         "text": "ポケカメンくんとコラボしました🖐️\nメイクもして、さて少し仮眠して定時はツイキャスで",
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
-        "likes": 1167,
+        "likes": 1166,
         "reposts": 69,
-        "views": 44645
+        "views": 44667
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6164
+        "views": 6179
       }
     ],
     "status_ok": true
@@ -167,6 +167,13 @@
     "channel_name": "ヒドンナちゃんねる",
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
+      {
+        "id": "WYwsrPieB1w",
+        "title": "【深夜のガチ炊き出し】自腹1万円の特製カレーを街で配り歩いた結果… ！！",
+        "published": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=WYwsrPieB1w",
+        "thumbnail": "https://i.ytimg.com/vi/WYwsrPieB1w/hqdefault.jpg"
+      },
       {
         "id": "LlSjyAZMLZA",
         "title": "【検証】ガチでこっくりさん召喚したら、ありえない怪奇現象が連発してパニックに…",
@@ -180,13 +187,6 @@
         "published": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=VPAgJS08VlU",
         "thumbnail": "https://i.ytimg.com/vi/VPAgJS08VlU/hqdefault.jpg"
-      },
-      {
-        "id": "7q-eR-x65q0",
-        "title": "【心霊配信】パ二ちゃんと深夜の心霊スポットで大パニック！？",
-        "published": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=7q-eR-x65q0",
-        "thumbnail": "https://i.ytimg.com/vi/7q-eR-x65q0/hqdefault.jpg"
       }
     ],
     "status_ok": true
