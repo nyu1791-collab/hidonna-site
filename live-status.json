@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-12 11:49:56 JST",
+  "fetched_at": "2026-12-13 02:26:50 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "冷蔵庫が壊れて、新しいのを買いにいく",
+    "viewers": 1548,
+    "category": "IRL",
     "thumbnail": "",
     "followers": 21683,
     "username": "HIDONNA",
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58192,
+    "followers": 58197,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5130
+        "views": 5136
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44710
+        "views": 44720
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6210
+        "views": 6216
       }
     ],
     "status_ok": true
