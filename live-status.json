@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-11 18:36:51 JST",
+  "fetched_at": "2026-12-12 11:49:56 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 21651,
+    "followers": 21683,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a265da-e8d8-779c-9ae1-89625364f27f",
+        "title": "花金　おとこを連れて帰るまで追われません",
+        "date": "2026-12-12",
+        "duration": "4:55:08",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a265da-e8d8-779c-9ae1-89625364f27f",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a265da-e8d8-779c-9ae1-89625364f27f/thumbnails/8854000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxxlBRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjVkYS1lOGQ4LTc3OWMtOWFlMS04OTYyNTM2NGYyN2YvdGh1bWJuYWlscwahAGw4ODU0MDAwLmpwZWcZATmBY0dFVFhAK11wkCSRRpIdp7_6nr1-r2ym1IME78BHKR-SMaCxh11iQu1t4V6byGtQwBCDjHhl5BdD-FPwbQaahAsfCQjc-w"
+      },
       {
         "id": "01a26082-b708-7059-9b92-9d8b8aab3910",
         "title": "バンコク最終日　さようなら",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa/thumbnails/11308500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxqI8RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNWU0Yy01YWMwLTdmYjMtYTVkZC01NWUxZjM4MDg0ZmEvdGh1bWJuYWlscwahAG0xMTMwODUwMC5qcGVnGQE5gWNHRVRYQOtgE5rGsCExQteiJE-l0H4bOO4n0yrY6DotzVbhJO7DBacctxnHaa4fexR-GbCCEnBej95yclWhykFzfwFZMHI"
-      },
-      {
-        "id": "01a25b96-08a8-7a0e-b80a-f2943b3c3abd",
-        "title": "バンコク3日目　男を買いに行く",
-        "date": "2026-12-10",
-        "duration": "5:15:45",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a25b96-08a8-7a0e-b80a-f2943b3c3abd",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a25b96-08a8-7a0e-b80a-f2943b3c3abd/thumbnails/9473500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxnI4RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNWI5Ni0wOGE4LTdhMGUtYjgwYS1mMjk0M2IzYzNhYmQvdGh1bWJuYWlscwahAGw5NDczNTAwLmpwZWcZATmBY0dFVFhA5GMHb45Q89RRWdTjKzYRB7GQ6aqQhQSJ-G-2LYRaMKq4QAoWt8U-91to8Ts7uLQCfYa584bsta5nBFmR5Nbpog"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58182,
+    "followers": 58192,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5121
+        "views": 5130
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44696
+        "views": 44710
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6203
+        "views": 6210
       }
     ],
     "status_ok": true
@@ -167,6 +167,13 @@
     "channel_name": "ヒドンナちゃんねる",
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
+      {
+        "id": "6cmg4CdkY5U",
+        "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
+        "published": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=6cmg4CdkY5U",
+        "thumbnail": "https://i.ytimg.com/vi/6cmg4CdkY5U/hqdefault.jpg"
+      },
       {
         "id": "WYwsrPieB1w",
         "title": "【深夜のガチ炊き出し】自腹1万円の特製カレーを街で配り歩いた結果… ！！",
@@ -180,13 +187,6 @@
         "published": "2026-12-08",
         "url": "https://www.youtube.com/watch?v=LlSjyAZMLZA",
         "thumbnail": "https://i.ytimg.com/vi/LlSjyAZMLZA/hqdefault.jpg"
-      },
-      {
-        "id": "VPAgJS08VlU",
-        "title": "あんのん君と真冬の屋外プールでガチシンクロで大熱演...！",
-        "published": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=VPAgJS08VlU",
-        "thumbnail": "https://i.ytimg.com/vi/VPAgJS08VlU/hqdefault.jpg"
       }
     ],
     "status_ok": true
