@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-13 02:26:50 JST",
+  "fetched_at": "2026-12-13 16:00:42 JST",
   "kick": {
-    "is_live": true,
-    "title": "冷蔵庫が壊れて、新しいのを買いにいく",
-    "viewers": 1548,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21683,
+    "followers": 21679,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a26adf-3618-74d9-aee6-71a8b115d1c6",
+        "title": "冷蔵庫が壊れて、新しいのを買いにいく",
+        "date": "2026-12-13",
+        "duration": "5:39:57",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a26adf-3618-74d9-aee6-71a8b115d1c6",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a26adf-3618-74d9-aee6-71a8b115d1c6/thumbnails/10198500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaax24URkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNmFkZi0zNjE4LTc0ZDktYWVlNi03MWE4YjExNWQxYzYvdGh1bWJuYWlscwahAG0xMDE5ODUwMC5qcGVnGQE5gWNHRVRYQCYTonYp5eIz-OK1-XavufaWYDR_al9_FZav5fe9WXSDT1cDirCNARcDUL9weHuZCTREGa_ruNGEbSJyiN8X6Ec"
+      },
       {
         "id": "01a265da-e8d8-779c-9ae1-89625364f27f",
         "title": "花金　おとこを連れて帰るまで追われません",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a26082-b708-7059-9b92-9d8b8aab3910",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a26082-b708-7059-9b92-9d8b8aab3910/thumbnails/5081500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxrpTRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjA4Mi1iNzA4LTcwNTktOWI5Mi05ZDhiOGFhYjM5MTAvdGh1bWJuYWlscwahAGw1MDgxNTAwLmpwZWcZATmBY0dFVFhAMYcu5kctp10QIo9GWn1GA0OQED_13i6XbfwDjvVApSxbUJsXnS1QbVhD_9nxkzKkbPH0mgDkUE6ekJf5JxKaUQ"
-      },
-      {
-        "id": "01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa",
-        "title": "バンコク最終日　タイの遊園地にいく",
-        "date": "2026-12-10",
-        "duration": "6:16:57",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a25e4c-5ac0-7fb3-a5dd-55e1f38084fa/thumbnails/11308500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaxqI8RkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNWU0Yy01YWMwLTdmYjMtYTVkZC01NWUxZjM4MDg0ZmEvdGh1bWJuYWlscwahAG0xMTMwODUwMC5qcGVnGQE5gWNHRVRYQOtgE5rGsCExQteiJE-l0H4bOO4n0yrY6DotzVbhJO7DBacctxnHaa4fexR-GbCCEnBej95yclWhykFzfwFZMHI"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58197,
+    "followers": 58193,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5136
+        "views": 5138
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44720
+        "views": 44726
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6216
+        "views": 6219
       }
     ],
     "status_ok": true
