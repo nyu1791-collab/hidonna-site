@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-14 19:16:29 JST",
+  "fetched_at": "2026-12-15 16:45:22 JST",
   "kick": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "category": "",
     "thumbnail": "",
-    "followers": 21678,
+    "followers": 21723,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a27470-1440-79f8-9753-608021089e65",
+        "title": "ホームレスに偽善活動、しみっちゃんがやってくる",
+        "date": "2026-12-14",
+        "duration": "9:46:43",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a27470-1440-79f8-9753-608021089e65",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a27470-1440-79f8-9753-608021089e65/thumbnails/17601500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayBlDhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzQ3MC0xNDQwLTc5ZjgtOTc1My02MDgwMjEwODllNjUvdGh1bWJuYWlscwahAG0xNzYwMTUwMC5qcGVnGQE5gWNHRVRYQPIwSODMdSJCz94m3IFRwxUc_nPqvCsc3Au-NQD492XpmKrtb4BNDlg6nAaJ5OlLW13_h6nUdxoD0MqmRB0eMo8"
+      },
       {
         "id": "01a26adf-3618-74d9-aee6-71a8b115d1c6",
         "title": "冷蔵庫が壊れて、新しいのを買いにいく",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a265da-e8d8-779c-9ae1-89625364f27f",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a265da-e8d8-779c-9ae1-89625364f27f/thumbnails/8854000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxxlBRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjVkYS1lOGQ4LTc3OWMtOWFlMS04OTYyNTM2NGYyN2YvdGh1bWJuYWlscwahAGw4ODU0MDAwLmpwZWcZATmBY0dFVFhAK11wkCSRRpIdp7_6nr1-r2ym1IME78BHKR-SMaCxh11iQu1t4V6byGtQwBCDjHhl5BdD-FPwbQaahAsfCQjc-w"
-      },
-      {
-        "id": "01a26082-b708-7059-9b92-9d8b8aab3910",
-        "title": "バンコク最終日　さようなら",
-        "date": "2026-12-11",
-        "duration": "2:49:23",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a26082-b708-7059-9b92-9d8b8aab3910",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a26082-b708-7059-9b92-9d8b8aab3910/thumbnails/5081500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaaxrpTRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNjA4Mi1iNzA4LTcwNTktOWI5Mi05ZDhiOGFhYjM5MTAvdGh1bWJuYWlscwahAGw1MDgxNTAwLmpwZWcZATmBY0dFVFhAMYcu5kctp10QIo9GWn1GA0OQED_13i6XbfwDjvVApSxbUJsXnS1QbVhD_9nxkzKkbPH0mgDkUE6ekJf5JxKaUQ"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58189,
+    "followers": 58186,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5147
+        "views": 5153
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1166,
         "reposts": 69,
-        "views": 44737
+        "views": 44747
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6228
+        "views": 6235
       }
     ],
     "status_ok": true
@@ -168,27 +168,27 @@
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
       {
-        "id": "6cmg4CdkY5U",
-        "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
-        "published": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=6cmg4CdkY5U",
-        "thumbnail": "https://i.ytimg.com/vi/6cmg4CdkY5U/hqdefault.jpg"
+        "id": "I7eLLRDpNFc",
+        "title": "ヒドンナお一人サスペンス劇場　エンドロールver.",
+        "published": "2026-07-09",
+        "url": "https://www.youtube.com/watch?v=I7eLLRDpNFc",
+        "thumbnail": "https://i.ytimg.com/vi/I7eLLRDpNFc/hqdefault.jpg"
       },
       {
-        "id": "WYwsrPieB1w",
-        "title": "【深夜のガチ炊き出し】自腹1万円の特製カレーを街で配り歩いた結果… ！！",
-        "published": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=WYwsrPieB1w",
-        "thumbnail": "https://i.ytimg.com/vi/WYwsrPieB1w/hqdefault.jpg"
+        "id": "7QR5TZdWfRQ",
+        "title": "エグプリフェス2026",
+        "published": "2026-06-21",
+        "url": "https://www.youtube.com/watch?v=7QR5TZdWfRQ",
+        "thumbnail": "https://i.ytimg.com/vi/7QR5TZdWfRQ/hqdefault.jpg"
       },
       {
-        "id": "LlSjyAZMLZA",
-        "title": "【検証】ガチでこっくりさん召喚したら、ありえない怪奇現象が連発してパニックに…",
-        "published": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=LlSjyAZMLZA",
-        "thumbnail": "https://i.ytimg.com/vi/LlSjyAZMLZA/hqdefault.jpg"
+        "id": "L5T0R9id454",
+        "title": "2016→2026 ヒドンナ配信10周年記念｜10年間の感謝を込めて",
+        "published": "2026-04-23",
+        "url": "https://www.youtube.com/watch?v=L5T0R9id454",
+        "thumbnail": "https://i.ytimg.com/vi/L5T0R9id454/hqdefault.jpg"
       }
     ],
-    "status_ok": true
+    "status_ok": false
   }
 }
