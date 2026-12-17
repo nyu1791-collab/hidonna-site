@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-18 04:52:34 JST",
+  "fetched_at": "2026-12-18 08:13:08 JST",
   "kick": {
-    "is_live": true,
-    "title": "イケメンを捕まえるまで終われません",
-    "viewers": 3878,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21943,
+    "followers": 21947,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2841f-71d8-721e-a55c-58d05325be54",
+        "title": "イケメンを捕まえるまで終われません",
+        "date": "2026-12-17",
+        "duration": "8:41:23",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a2841f-71d8-721e-a55c-58d05325be54",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2841f-71d8-721e-a55c-58d05325be54/thumbnails/15641500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayRZrBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODQxZi03MWQ4LTcyMWUtYTU1Yy01OGQwNTMyNWJlNTQvdGh1bWJuYWlscwahAG0xNTY0MTUwMC5qcGVnGQE5gWNHRVRYQFRlOPm2DaOA9dLwM9qwFdke8_WaXocP3tGVt0VUwWGnB0CsOJ-xLKAmiXpQ1QvhtV-SQTj6VYgYRjHwbMPLyqM"
+      },
       {
         "id": "01a2826c-6aa8-7dd3-ac85-fc076c53471a",
         "title": "カードを失くした、ハンバーガー大食い大会へ行く、カレンダー撮影をする",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a27eb9-3a30-7130-9a83-16c353ab8c66",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a27eb9-3a30-7130-9a83-16c353ab8c66/thumbnails/16476000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayL-WRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyN2ViOS0zYTMwLTcxMzAtOWE4My0xNmMzNTNhYjhjNjYvdGh1bWJuYWlscwahAG0xNjQ3NjAwMC5qcGVnGQE5gWNHRVRYQEeDvrTodaauovLdEVE3xH4gxWRuxRVW4Ok65MHe8Z4Rdv-JfNJfhcInNTKUjyvv6uBbsXA_oJRfJeNtfdl5Rg4"
-      },
-      {
-        "id": "01a27996-5cb8-70b6-8fc9-b4d497ced0e3",
-        "title": "深夜の歌舞伎町でスクール水着で中国ダンス",
-        "date": "2026-12-15",
-        "duration": "9:43:09",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a27996-5cb8-70b6-8fc9-b4d497ced0e3",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a27996-5cb8-70b6-8fc9-b4d497ced0e3/thumbnails/17495500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayG1thkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzk5Ni01Y2I4LTcwYjYtOGZjOS1iNGQ0OTdjZWQwZTMvdGh1bWJuYWlscwahAG0xNzQ5NTUwMC5qcGVnGQE5gWNHRVRYQOSN1MNJyvFMLLhG5brLp-oXl2QTZm0rxYYrBb9zlRSaU5zBmqVJjRHFXwSqB3BCldbQJBkGASwiDIKMqK8ZiVk"
       }
     ],
     "status_ok": true
@@ -110,7 +110,7 @@
         "title": "モイ！iPhoneからキャス配信中 - / すき家の全トッピングチャレンジを一緒にやらない？",
         "date": "2026-12-03 00:29",
         "duration": "03:14",
-        "views": 560,
+        "views": 561,
         "url": "https://twitcasting.tv/hid0nna/movie/843635631",
         "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/af/db/3248dbaf-1.jpg"
       },
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44782
+        "views": 44781
       },
       {
         "id": "2123079187661803848",
