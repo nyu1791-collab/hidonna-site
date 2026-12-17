@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-17 17:48:01 JST",
+  "fetched_at": "2026-12-18 00:26:01 JST",
   "kick": {
     "is_live": true,
-    "title": "カードを失くした、ハンバーガー大食い大会へ行く、カレンダー撮影をする",
-    "viewers": 1731,
+    "title": "イケメンを捕まえるまで終われません",
+    "viewers": 2495,
     "category": "IRL",
     "thumbnail": "",
-    "followers": 21873,
+    "followers": 21923,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2826c-6aa8-7dd3-ac85-fc076c53471a",
+        "title": "カードを失くした、ハンバーガー大食い大会へ行く、カレンダー撮影をする",
+        "date": "2026-12-17",
+        "duration": "4:44:37",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a2826c-6aa8-7dd3-ac85-fc076c53471a",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2826c-6aa8-7dd3-ac85-fc076c53471a/thumbnails/8538500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayOyzxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODI2Yy02YWE4LTdkZDMtYWM4NS1mYzA3NmM1MzQ3MWEvdGh1bWJuYWlscwahAGw4NTM4NTAwLmpwZWcZATmBY0dFVFhAW5xFMTisg6yIHAvCdcLewE72mm7SN6vcXequ5fG8S5pgrfhq5NRmhCgGV9gXMkFHe-S1oDpf-q0QnrqJ3J1atw"
+      },
       {
         "id": "01a27eb9-3a30-7130-9a83-16c353ab8c66",
         "title": "ハンバーガー大食いメンバーと決起集会をやりたい",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a27996-5cb8-70b6-8fc9-b4d497ced0e3",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a27996-5cb8-70b6-8fc9-b4d497ced0e3/thumbnails/17495500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayG1thkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzk5Ni01Y2I4LTcwYjYtOGZjOS1iNGQ0OTdjZWQwZTMvdGh1bWJuYWlscwahAG0xNzQ5NTUwMC5qcGVnGQE5gWNHRVRYQOSN1MNJyvFMLLhG5brLp-oXl2QTZm0rxYYrBb9zlRSaU5zBmqVJjRHFXwSqB3BCldbQJBkGASwiDIKMqK8ZiVk"
-      },
-      {
-        "id": "01a27470-1440-79f8-9753-608021089e65",
-        "title": "ホームレスに偽善活動、しみっちゃんがやってくる",
-        "date": "2026-12-14",
-        "duration": "9:46:43",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a27470-1440-79f8-9753-608021089e65",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a27470-1440-79f8-9753-608021089e65/thumbnails/17601500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayBlDhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyNzQ3MC0xNDQwLTc5ZjgtOTc1My02MDgwMjEwODllNjUvdGh1bWJuYWlscwahAG0xNzYwMTUwMC5qcGVnGQE5gWNHRVRYQPIwSODMdSJCz94m3IFRwxUc_nPqvCsc3Au-NQD492XpmKrtb4BNDlg6nAaJ5OlLW13_h6nUdxoD0MqmRB0eMo8"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58175,
+    "followers": 58174,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5176
+        "views": 5180
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44778
+        "views": 44781
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6258
+        "views": 6261
       }
     ],
     "status_ok": true
