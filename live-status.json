@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-18 17:30:38 JST",
+  "fetched_at": "2026-12-19 00:16:07 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "花金！！イケメン今日こそ捕まえるから見てて",
+    "viewers": 1371,
+    "category": "IRL",
     "thumbnail": "",
     "followers": 21944,
     "username": "HIDONNA",
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58171,
+    "followers": 58167,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5182
+        "views": 5183
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44784
+        "views": 44785
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6263
+        "views": 6264
       }
     ],
     "status_ok": true
@@ -167,6 +167,13 @@
     "channel_name": "ヒドンナちゃんねる",
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
+      {
+        "id": "cZI8x_0RaCM",
+        "title": "【タイ旅行】ピンク民族衣装で本気撮影＆超高層タワーのガラス床と宙吊りで大絶叫！【ヒドンナ切り抜き】",
+        "published": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=cZI8x_0RaCM",
+        "thumbnail": "https://i.ytimg.com/vi/cZI8x_0RaCM/hqdefault.jpg"
+      },
       {
         "id": "6cmg4CdkY5U",
         "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
@@ -180,13 +187,6 @@
         "published": "2026-12-09",
         "url": "https://www.youtube.com/watch?v=WYwsrPieB1w",
         "thumbnail": "https://i.ytimg.com/vi/WYwsrPieB1w/hqdefault.jpg"
-      },
-      {
-        "id": "LlSjyAZMLZA",
-        "title": "【検証】ガチでこっくりさん召喚したら、ありえない怪奇現象が連発してパニックに…",
-        "published": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=LlSjyAZMLZA",
-        "thumbnail": "https://i.ytimg.com/vi/LlSjyAZMLZA/hqdefault.jpg"
       }
     ],
     "status_ok": true
