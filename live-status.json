@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-19 04:49:03 JST",
+  "fetched_at": "2026-12-19 08:10:32 JST",
   "kick": {
-    "is_live": true,
-    "title": "出会い系で捕まえた男に会いにいく",
-    "viewers": 2474,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21957,
+    "followers": 21967,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a28908-0570-7d4f-8d53-1cc1caf9ea2f",
+        "title": "出会い系で捕まえた男に会いにいく",
+        "date": "2026-12-18",
+        "duration": "9:38:20",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a28908-0570-7d4f-8d53-1cc1caf9ea2f",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a28908-0570-7d4f-8d53-1cc1caf9ea2f/thumbnails/17350000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayWotxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODkwOC0wNTcwLTdkNGYtOGQ1My0xY2MxY2FmOWVhMmYvdGh1bWJuYWlscwahAG0xNzM1MDAwMC5qcGVnGQE5gWNHRVRYQCkLjbQMf2q-KksiXrDXDu_tON9y1UoDiohlKDtjC_8rCEjE0NNvpyD8F-OwkjCe8DR5zAVZ8r8pPrg261JJ5qo"
+      },
       {
         "id": "01a2841f-71d8-721e-a55c-58d05325be54",
         "title": "イケメンを捕まえるまで終われません",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a2826c-6aa8-7dd3-ac85-fc076c53471a",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2826c-6aa8-7dd3-ac85-fc076c53471a/thumbnails/8538500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayOyzxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODI2Yy02YWE4LTdkZDMtYWM4NS1mYzA3NmM1MzQ3MWEvdGh1bWJuYWlscwahAGw4NTM4NTAwLmpwZWcZATmBY0dFVFhAW5xFMTisg6yIHAvCdcLewE72mm7SN6vcXequ5fG8S5pgrfhq5NRmhCgGV9gXMkFHe-S1oDpf-q0QnrqJ3J1atw"
-      },
-      {
-        "id": "01a27eb9-3a30-7130-9a83-16c353ab8c66",
-        "title": "ハンバーガー大食いメンバーと決起集会をやりたい",
-        "date": "2026-12-16",
-        "duration": "9:09:12",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a27eb9-3a30-7130-9a83-16c353ab8c66",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a27eb9-3a30-7130-9a83-16c353ab8c66/thumbnails/16476000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayL-WRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyN2ViOS0zYTMwLTcxMzAtOWE4My0xNmMzNTNhYjhjNjYvdGh1bWJuYWlscwahAG0xNjQ3NjAwMC5qcGVnGQE5gWNHRVRYQEeDvrTodaauovLdEVE3xH4gxWRuxRVW4Ok65MHe8Z4Rdv-JfNJfhcInNTKUjyvv6uBbsXA_oJRfJeNtfdl5Rg4"
       }
     ],
     "status_ok": true
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5182
+        "views": 5183
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44788
+        "views": 44789
       },
       {
         "id": "2123079187661803848",
