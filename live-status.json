@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-20 02:54:28 JST",
+  "fetched_at": "2026-12-20 05:46:03 JST",
   "kick": {
-    "is_live": true,
-    "title": "ナンパした人と嵐のデート、悲しみのデートに行きたくない",
-    "viewers": 1407,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21979,
+    "followers": 21989,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a28e2d-5fa0-73af-acbc-2d9e4a40b032",
+        "title": "ナンパした人と嵐のデート、悲しみのデートに行きたくない",
+        "date": "2026-12-19",
+        "duration": "8:15:25",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a28e2d-5fa0-73af-acbc-2d9e4a40b032",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a28e2d-5fa0-73af-acbc-2d9e4a40b032/thumbnails/14862500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaybmhBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOGUyZC01ZmEwLTczYWYtYWNiYy0yZDllNGE0MGIwMzIvdGh1bWJuYWlscwahAG0xNDg2MjUwMC5qcGVnGQE5gWNHRVRYQAd0TLQf0QQ8p02U9lHi8yPUv14mFKMfwPxnVnBTi5HaSQnlqrXu2E1KXQXghjubB_wpXJvPDy0r2yKQsRhZ6OA"
+      },
       {
         "id": "01a28908-0570-7d4f-8d53-1cc1caf9ea2f",
         "title": "出会い系で捕まえた男に会いにいく",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a2841f-71d8-721e-a55c-58d05325be54",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2841f-71d8-721e-a55c-58d05325be54/thumbnails/15641500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayRZrBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODQxZi03MWQ4LTcyMWUtYTU1Yy01OGQwNTMyNWJlNTQvdGh1bWJuYWlscwahAG0xNTY0MTUwMC5qcGVnGQE5gWNHRVRYQFRlOPm2DaOA9dLwM9qwFdke8_WaXocP3tGVt0VUwWGnB0CsOJ-xLKAmiXpQ1QvhtV-SQTj6VYgYRjHwbMPLyqM"
-      },
-      {
-        "id": "01a2826c-6aa8-7dd3-ac85-fc076c53471a",
-        "title": "カードを失くした、ハンバーガー大食い大会へ行く、カレンダー撮影をする",
-        "date": "2026-12-17",
-        "duration": "4:44:37",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a2826c-6aa8-7dd3-ac85-fc076c53471a",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2826c-6aa8-7dd3-ac85-fc076c53471a/thumbnails/8538500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayOyzxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODI2Yy02YWE4LTdkZDMtYWM4NS1mYzA3NmM1MzQ3MWEvdGh1bWJuYWlscwahAGw4NTM4NTAwLmpwZWcZATmBY0dFVFhAW5xFMTisg6yIHAvCdcLewE72mm7SN6vcXequ5fG8S5pgrfhq5NRmhCgGV9gXMkFHe-S1oDpf-q0QnrqJ3J1atw"
       }
     ],
     "status_ok": true
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5185
+        "views": 5188
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44792
+        "views": 44799
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6266
+        "views": 6271
       }
     ],
     "status_ok": true
