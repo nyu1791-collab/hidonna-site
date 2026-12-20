@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-21 03:53:32 JST",
+  "fetched_at": "2026-12-21 07:00:54 JST",
   "kick": {
-    "is_live": true,
-    "title": "昨日の反省会、都内大雪の中ソリで滑り台をするから見てて",
-    "viewers": 1907,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 21999,
+    "followers": 22009,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a29352-5828-72c3-a140-0ee67cc2fb45",
+        "title": "昨日の反省会、都内大雪の中ソリで滑り台をするから見てて",
+        "date": "2026-12-20",
+        "duration": "9:53:23",
+        "category": "Just Chatting",
+        "url": "https://kick.com/hidonna/videos/01a29352-5828-72c3-a140-0ee67cc2fb45",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a29352-5828-72c3-a140-0ee67cc2fb45/thumbnails/17801500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayhOoRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTM1Mi01ODI4LTcyYzMtYTE0MC0wZWU2N2NjMmZiNDUvdGh1bWJuYWlscwahAG0xNzgwMTUwMC5qcGVnGQE5gWNHRVRYQNEyPc31n_ow_mn_EZ6eu2vsJjKb0X5Hxnw-i81i2pJx8yZrXIkX-n_JdsTjkZ6KPMhIeaduiBn0OgfkS_1bZKk"
+      },
       {
         "id": "01a28e2d-5fa0-73af-acbc-2d9e4a40b032",
         "title": "ナンパした人と嵐のデート、悲しみのデートに行きたくない",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a28908-0570-7d4f-8d53-1cc1caf9ea2f",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a28908-0570-7d4f-8d53-1cc1caf9ea2f/thumbnails/17350000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayWotxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODkwOC0wNTcwLTdkNGYtOGQ1My0xY2MxY2FmOWVhMmYvdGh1bWJuYWlscwahAG0xNzM1MDAwMC5qcGVnGQE5gWNHRVRYQCkLjbQMf2q-KksiXrDXDu_tON9y1UoDiohlKDtjC_8rCEjE0NNvpyD8F-OwkjCe8DR5zAVZ8r8pPrg261JJ5qo"
-      },
-      {
-        "id": "01a2841f-71d8-721e-a55c-58d05325be54",
-        "title": "イケメンを捕まえるまで終われません",
-        "date": "2026-12-17",
-        "duration": "8:41:23",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a2841f-71d8-721e-a55c-58d05325be54",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2841f-71d8-721e-a55c-58d05325be54/thumbnails/15641500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayRZrBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODQxZi03MWQ4LTcyMWUtYTU1Yy01OGQwNTMyNWJlNTQvdGh1bWJuYWlscwahAG0xNTY0MTUwMC5qcGVnGQE5gWNHRVRYQFRlOPm2DaOA9dLwM9qwFdke8_WaXocP3tGVt0VUwWGnB0CsOJ-xLKAmiXpQ1QvhtV-SQTj6VYgYRjHwbMPLyqM"
       }
     ],
     "status_ok": true
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5193
+        "views": 5194
       },
       {
         "id": "2123338454012666358",
