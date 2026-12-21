@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-21 16:10:33 JST",
+  "fetched_at": "2026-12-22 01:51:05 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "極寒ローションフィギュアスケートをするから見てて",
+    "viewers": 3268,
+    "category": "Just Chatting",
     "thumbnail": "",
-    "followers": 22009,
+    "followers": 22022,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58157,
+    "followers": 58160,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5195
+        "views": 5196
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44805
+        "views": 44808
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6275
+        "views": 6276
       }
     ],
     "status_ok": true
@@ -168,27 +168,27 @@
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
       {
-        "id": "I7eLLRDpNFc",
-        "title": "ヒドンナお一人サスペンス劇場　エンドロールver.",
-        "published": "2026-07-09",
-        "url": "https://www.youtube.com/watch?v=I7eLLRDpNFc",
-        "thumbnail": "https://i.ytimg.com/vi/I7eLLRDpNFc/hqdefault.jpg"
+        "id": "Ip3gfALTJ9s",
+        "title": "【タイ旅行】至近距離の虎撮影＆逆転交渉で念願の象乗り！【ヒドンナ切り抜き】",
+        "published": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=Ip3gfALTJ9s",
+        "thumbnail": "https://i.ytimg.com/vi/Ip3gfALTJ9s/hqdefault.jpg"
       },
       {
-        "id": "7QR5TZdWfRQ",
-        "title": "エグプリフェス2026",
-        "published": "2026-06-21",
-        "url": "https://www.youtube.com/watch?v=7QR5TZdWfRQ",
-        "thumbnail": "https://i.ytimg.com/vi/7QR5TZdWfRQ/hqdefault.jpg"
+        "id": "cZI8x_0RaCM",
+        "title": "【タイ旅行】ピンク民族衣装で本気撮影＆超高層タワーのガラス床と宙吊りで大絶叫！【ヒドンナ切り抜き】",
+        "published": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=cZI8x_0RaCM",
+        "thumbnail": "https://i.ytimg.com/vi/cZI8x_0RaCM/hqdefault.jpg"
       },
       {
-        "id": "L5T0R9id454",
-        "title": "2016→2026 ヒドンナ配信10周年記念｜10年間の感謝を込めて",
-        "published": "2026-04-23",
-        "url": "https://www.youtube.com/watch?v=L5T0R9id454",
-        "thumbnail": "https://i.ytimg.com/vi/L5T0R9id454/hqdefault.jpg"
+        "id": "6cmg4CdkY5U",
+        "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
+        "published": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=6cmg4CdkY5U",
+        "thumbnail": "https://i.ytimg.com/vi/6cmg4CdkY5U/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
