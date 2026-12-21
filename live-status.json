@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-22 01:51:05 JST",
+  "fetched_at": "2026-12-22 08:18:17 JST",
   "kick": {
-    "is_live": true,
-    "title": "極寒ローションフィギュアスケートをするから見てて",
-    "viewers": 3268,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 22022,
+    "followers": 22051,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2988c-fb90-723b-aecd-96ab9f6a30b2",
+        "title": "極寒ローションフィギュアスケートをするから見てて",
+        "date": "2026-12-21",
+        "duration": "9:23:32",
+        "category": "Just Chatting",
+        "url": "https://kick.com/hidonna/videos/01a2988c-fb90-723b-aecd-96ab9f6a30b2",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2988c-fb90-723b-aecd-96ab9f6a30b2/thumbnails/16907500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaymeVRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTg4Yy1mYjkwLTcyM2ItYWVjZC05NmFiOWY2YTMwYjIvdGh1bWJuYWlscwahAG0xNjkwNzUwMC5qcGVnGQE5gWNHRVRYQLxGNm_Hq78EmWJrJKXXVXcu_rOuOLPlzZRP67ef61mq9lHwmxiI_WcaYYw7tyWBu25mGa08oWZBSXcoZwqk3hQ"
+      },
       {
         "id": "01a29352-5828-72c3-a140-0ee67cc2fb45",
         "title": "昨日の反省会、都内大雪の中ソリで滑り台をするから見てて",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a28e2d-5fa0-73af-acbc-2d9e4a40b032",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a28e2d-5fa0-73af-acbc-2d9e4a40b032/thumbnails/14862500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaybmhBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOGUyZC01ZmEwLTczYWYtYWNiYy0yZDllNGE0MGIwMzIvdGh1bWJuYWlscwahAG0xNDg2MjUwMC5qcGVnGQE5gWNHRVRYQAd0TLQf0QQ8p02U9lHi8yPUv14mFKMfwPxnVnBTi5HaSQnlqrXu2E1KXQXghjubB_wpXJvPDy0r2yKQsRhZ6OA"
-      },
-      {
-        "id": "01a28908-0570-7d4f-8d53-1cc1caf9ea2f",
-        "title": "出会い系で捕まえた男に会いにいく",
-        "date": "2026-12-18",
-        "duration": "9:38:20",
-        "category": "IRL",
-        "url": "https://kick.com/hidonna/videos/01a28908-0570-7d4f-8d53-1cc1caf9ea2f",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a28908-0570-7d4f-8d53-1cc1caf9ea2f/thumbnails/17350000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayWotxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyODkwOC0wNTcwLTdkNGYtOGQ1My0xY2MxY2FmOWVhMmYvdGh1bWJuYWlscwahAG0xNzM1MDAwMC5qcGVnGQE5gWNHRVRYQCkLjbQMf2q-KksiXrDXDu_tON9y1UoDiohlKDtjC_8rCEjE0NNvpyD8F-OwkjCe8DR5zAVZ8r8pPrg261JJ5qo"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58160,
+    "followers": 58159,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5196
+        "views": 5197
       },
       {
         "id": "2123338454012666358",
