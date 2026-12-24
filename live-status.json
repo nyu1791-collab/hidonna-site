@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-25 00:45:01 JST",
+  "fetched_at": "2026-12-25 05:53:51 JST",
   "kick": {
-    "is_live": true,
-    "title": "新宿で待ち合わせデート、クリスマスプレゼントを配ったりするから見てて",
-    "viewers": 934,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 22081,
+    "followers": 20740,
     "username": "HIDONNA",
-    "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
-    "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
+    "avatar": "./assets/avatar_kick.webp",
+    "bio": "女装配信者\nKICK: 配信開始！主に深夜から朝方にかけて配信\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
       {
@@ -40,14 +40,14 @@
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2988c-fb90-723b-aecd-96ab9f6a30b2/thumbnails/16907500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaymeVRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTg4Yy1mYjkwLTcyM2ItYWVjZC05NmFiOWY2YTMwYjIvdGh1bWJuYWlscwahAG0xNjkwNzUwMC5qcGVnGQE5gWNHRVRYQLxGNm_Hq78EmWJrJKXXVXcu_rOuOLPlzZRP67ef61mq9lHwmxiI_WcaYYw7tyWBu25mGa08oWZBSXcoZwqk3hQ"
       }
     ],
-    "status_ok": true
+    "status_ok": false
   },
   "whowatch": {
     "is_live": false,
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58230,
+    "followers": 58232,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
