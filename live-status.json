@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-24 06:41:41 JST",
+  "fetched_at": "2026-12-24 10:55:54 JST",
   "kick": {
-    "is_live": true,
-    "title": "紅白振り返り、高級ガチャをやるから見てて",
-    "viewers": 2434,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 22079,
+    "followers": 22080,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2a41d-7a48-72dc-941c-f54a51785ea9",
+        "title": "紅白振り返り、高級ガチャをやるから見てて",
+        "date": "2026-12-24",
+        "duration": "3:42:44",
+        "category": "Just Chatting",
+        "url": "https://kick.com/hidonna/videos/01a2a41d-7a48-72dc-941c-f54a51785ea9",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2a41d-7a48-72dc-941c-f54a51785ea9/thumbnails/6683000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayxEUhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYTQxZC03YTQ4LTcyZGMtOTQxYy1mNTRhNTE3ODVlYTkvdGh1bWJuYWlscwahAGw2NjgzMDAwLmpwZWcZATmBY0dFVFhApuQu6Y9gWBcMCgnkbMBy7HZyayhjzYaDQYi1HshG7Uf-5R2TRuNUwyGUAgmHPS4EHyBATty2sMhegMB4U6QTQQ"
+      },
       {
         "id": "01a2a2c5-b660-744e-bd1a-9ceb5f86f40a",
         "title": "紅白振り返り、高級ガチャをやるから見てて",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/hidonna/videos/01a2988c-fb90-723b-aecd-96ab9f6a30b2",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2988c-fb90-723b-aecd-96ab9f6a30b2/thumbnails/16907500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaymeVRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTg4Yy1mYjkwLTcyM2ItYWVjZC05NmFiOWY2YTMwYjIvdGh1bWJuYWlscwahAG0xNjkwNzUwMC5qcGVnGQE5gWNHRVRYQLxGNm_Hq78EmWJrJKXXVXcu_rOuOLPlzZRP67ef61mq9lHwmxiI_WcaYYw7tyWBu25mGa08oWZBSXcoZwqk3hQ"
-      },
-      {
-        "id": "01a29352-5828-72c3-a140-0ee67cc2fb45",
-        "title": "昨日の反省会、都内大雪の中ソリで滑り台をするから見てて",
-        "date": "2026-12-20",
-        "duration": "9:53:23",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a29352-5828-72c3-a140-0ee67cc2fb45",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a29352-5828-72c3-a140-0ee67cc2fb45/thumbnails/17801500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaayhOoRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyOTM1Mi01ODI4LTcyYzMtYTE0MC0wZWU2N2NjMmZiNDUvdGh1bWJuYWlscwahAG0xNzgwMTUwMC5qcGVnGQE5gWNHRVRYQNEyPc31n_ow_mn_EZ6eu2vsJjKb0X5Hxnw-i81i2pJx8yZrXIkX-n_JdsTjkZ6KPMhIeaduiBn0OgfkS_1bZKk"
       }
     ],
     "status_ok": true
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58205,
+    "followers": 58206,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5210
+        "views": 5212
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44833
+        "views": 44836
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6288
+        "views": 6290
       }
     ],
     "status_ok": true
