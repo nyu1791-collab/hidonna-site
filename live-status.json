@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 16:29:10 JST",
+  "fetched_at": "2026-12-26 00:03:16 JST",
   "kick": {
     "is_live": false,
     "title": "",
@@ -43,15 +43,15 @@
     "status_ok": false
   },
   "whowatch": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "thumbnail": "",
-    "followers": 58232,
+    "is_live": true,
+    "title": "【24時バトル】半額クリスマスケーキを探す",
+    "viewers": 871,
+    "thumbnail": "https://archive-s3.whowatch.tv/e0czjzFqZFqJ/VNigtqKW0X7K/erlyivYEQaon/composite/media/latest_thumbnail/640x352/thumb.jpg?s=uws2wyVWhpMSChWfQeokkg&t=1798297390&",
+    "followers": 58263,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
-    "url": "https://whowatch.tv/profile/t:hid0nna",
+    "url": "https://whowatch.tv/viewer/78823230",
     "archives": [
       {
         "id": "77643976",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5217
+        "views": 5220
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1167,
         "reposts": 69,
-        "views": 44844
+        "views": 44850
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6293
+        "views": 6295
       }
     ],
     "status_ok": true
@@ -168,27 +168,27 @@
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
       {
-        "id": "I7eLLRDpNFc",
-        "title": "ヒドンナお一人サスペンス劇場　エンドロールver.",
-        "published": "2026-07-09",
-        "url": "https://www.youtube.com/watch?v=I7eLLRDpNFc",
-        "thumbnail": "https://i.ytimg.com/vi/I7eLLRDpNFc/hqdefault.jpg"
+        "id": "Ip3gfALTJ9s",
+        "title": "【タイ旅行】至近距離の虎撮影＆逆転交渉で念願の象乗り！【ヒドンナ切り抜き】",
+        "published": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=Ip3gfALTJ9s",
+        "thumbnail": "https://i.ytimg.com/vi/Ip3gfALTJ9s/hqdefault.jpg"
       },
       {
-        "id": "7QR5TZdWfRQ",
-        "title": "エグプリフェス2026",
-        "published": "2026-06-21",
-        "url": "https://www.youtube.com/watch?v=7QR5TZdWfRQ",
-        "thumbnail": "https://i.ytimg.com/vi/7QR5TZdWfRQ/hqdefault.jpg"
+        "id": "cZI8x_0RaCM",
+        "title": "【タイ旅行】ピンク民族衣装で本気撮影＆超高層タワーのガラス床と宙吊りで大絶叫！【ヒドンナ切り抜き】",
+        "published": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=cZI8x_0RaCM",
+        "thumbnail": "https://i.ytimg.com/vi/cZI8x_0RaCM/hqdefault.jpg"
       },
       {
-        "id": "L5T0R9id454",
-        "title": "2016→2026 ヒドンナ配信10周年記念｜10年間の感謝を込めて",
-        "published": "2026-04-23",
-        "url": "https://www.youtube.com/watch?v=L5T0R9id454",
-        "thumbnail": "https://i.ytimg.com/vi/L5T0R9id454/hqdefault.jpg"
+        "id": "6cmg4CdkY5U",
+        "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
+        "published": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=6cmg4CdkY5U",
+        "thumbnail": "https://i.ytimg.com/vi/6cmg4CdkY5U/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
