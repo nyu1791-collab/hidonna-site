@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 09:58:00 JST",
+  "fetched_at": "2026-12-25 16:29:10 JST",
   "kick": {
     "is_live": false,
     "title": "",
@@ -47,7 +47,7 @@
     "title": "",
     "viewers": 0,
     "thumbnail": "",
-    "followers": 58233,
+    "followers": 58232,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
@@ -168,27 +168,27 @@
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
       {
-        "id": "Ip3gfALTJ9s",
-        "title": "【タイ旅行】至近距離の虎撮影＆逆転交渉で念願の象乗り！【ヒドンナ切り抜き】",
-        "published": "2026-12-21",
-        "url": "https://www.youtube.com/watch?v=Ip3gfALTJ9s",
-        "thumbnail": "https://i.ytimg.com/vi/Ip3gfALTJ9s/hqdefault.jpg"
+        "id": "I7eLLRDpNFc",
+        "title": "ヒドンナお一人サスペンス劇場　エンドロールver.",
+        "published": "2026-07-09",
+        "url": "https://www.youtube.com/watch?v=I7eLLRDpNFc",
+        "thumbnail": "https://i.ytimg.com/vi/I7eLLRDpNFc/hqdefault.jpg"
       },
       {
-        "id": "cZI8x_0RaCM",
-        "title": "【タイ旅行】ピンク民族衣装で本気撮影＆超高層タワーのガラス床と宙吊りで大絶叫！【ヒドンナ切り抜き】",
-        "published": "2026-12-18",
-        "url": "https://www.youtube.com/watch?v=cZI8x_0RaCM",
-        "thumbnail": "https://i.ytimg.com/vi/cZI8x_0RaCM/hqdefault.jpg"
+        "id": "7QR5TZdWfRQ",
+        "title": "エグプリフェス2026",
+        "published": "2026-06-21",
+        "url": "https://www.youtube.com/watch?v=7QR5TZdWfRQ",
+        "thumbnail": "https://i.ytimg.com/vi/7QR5TZdWfRQ/hqdefault.jpg"
       },
       {
-        "id": "6cmg4CdkY5U",
-        "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
-        "published": "2026-12-11",
-        "url": "https://www.youtube.com/watch?v=6cmg4CdkY5U",
-        "thumbnail": "https://i.ytimg.com/vi/6cmg4CdkY5U/hqdefault.jpg"
+        "id": "L5T0R9id454",
+        "title": "2016→2026 ヒドンナ配信10周年記念｜10年間の感謝を込めて",
+        "published": "2026-04-23",
+        "url": "https://www.youtube.com/watch?v=L5T0R9id454",
+        "thumbnail": "https://i.ytimg.com/vi/L5T0R9id454/hqdefault.jpg"
       }
     ],
-    "status_ok": true
+    "status_ok": false
   }
 }
