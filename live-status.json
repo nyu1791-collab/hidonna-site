@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-26 22:37:49 JST",
+  "fetched_at": "2026-12-27 03:21:33 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "ミステリーツアー心霊に行く",
+    "viewers": 1460,
+    "category": "Just Chatting",
     "thumbnail": "",
-    "followers": 22079,
+    "followers": 22087,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
@@ -43,15 +43,15 @@
     "status_ok": true
   },
   "whowatch": {
-    "is_live": true,
-    "title": "【22時バトル】ちょっと旅行にでも行きます",
-    "viewers": 654,
-    "thumbnail": "https://archive-s3.whowatch.tv/AVkwuE507ukA/aQ8hjc6hNPm8/XMS3gc3zsYiq/composite/media/latest_thumbnail/640x352/thumb.jpg?s=HMwtIh8GMtQgJDVlqbjd8Q&t=1798378664&",
-    "followers": 58296,
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "thumbnail": "",
+    "followers": 58303,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
-    "url": "https://whowatch.tv/viewer/78846845",
+    "url": "https://whowatch.tv/profile/t:hid0nna",
     "archives": [
       {
         "id": "77643976",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5228
+        "views": 5231
       },
       {
         "id": "2123338454012666358",
@@ -146,9 +146,9 @@
         "date": "2026-11-19 17:51",
         "text": "ポケカメンくんとコラボしました🖐️\nメイクもして、さて少し仮眠して定時はツイキャスで",
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
-        "likes": 1167,
+        "likes": 1166,
         "reposts": 69,
-        "views": 44867
+        "views": 44869
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6303
+        "views": 6305
       }
     ],
     "status_ok": true
