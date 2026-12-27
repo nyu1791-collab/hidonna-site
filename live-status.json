@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-28 04:13:11 JST",
+  "fetched_at": "2026-12-28 07:53:13 JST",
   "kick": {
-    "is_live": true,
-    "title": "ねむこちゃんと一緒にイケメン狩り",
-    "viewers": 6958,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 22139,
+    "followers": 22146,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2b81e-8690-752b-aeed-2279b6506e8b",
+        "title": "ねむこちゃんと一緒にイケメン狩り",
+        "date": "2026-12-28",
+        "duration": "4:20:50",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a2b81e-8690-752b-aeed-2279b6506e8b",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2b81e-8690-752b-aeed-2279b6506e8b/thumbnails/7825000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazFsPhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjgxZS04NjkwLTc1MmItYWVlZC0yMjc5YjY1MDZlOGIvdGh1bWJuYWlscwahAGw3ODI1MDAwLmpwZWcZATmBY0dFVFhA4kaYHV2EmduM0UwhYLEiRWfvbPjI1izXqbogtpsM5FlnjcNTsioFREIoPlwtj4us1Y4xBbZY0KR5UkW0HhjfNw"
+      },
       {
         "id": "01a2b5b5-1810-7178-9476-fa00f7bf116a",
         "title": "川越なう、飲酒チェックする",
@@ -29,15 +38,6 @@
         "category": "Just Chatting",
         "url": "https://kick.com/hidonna/videos/01a2b310-65b0-76c6-9e18-3e80a1447767",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2b310-65b0-76c6-9e18-3e80a1447767/thumbnails/9177500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazArhRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjMxMC02NWIwLTc2YzYtOWUxOC0zZTgwYTE0NDc3NjcvdGh1bWJuYWlscwahAGw5MTc3NTAwLmpwZWcZATmBY0dFVFhAJXVrnCJDrIR9vwiSHm8L6Db9IGbk2ewBFryyPahH6MOYozRN4n7h3WehImwFRT_xwS0xQln0ttxseWaR2Z02Vg"
-      },
-      {
-        "id": "01a2a41d-7a48-72dc-941c-f54a51785ea9",
-        "title": "紅白振り返り、高級ガチャをやるから見てて",
-        "date": "2026-12-24",
-        "duration": "3:42:44",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a2a41d-7a48-72dc-941c-f54a51785ea9",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2a41d-7a48-72dc-941c-f54a51785ea9/thumbnails/6683000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayxEUhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYTQxZC03YTQ4LTcyZGMtOTQxYy1mNTRhNTE3ODVlYTkvdGh1bWJuYWlscwahAGw2NjgzMDAwLmpwZWcZATmBY0dFVFhApuQu6Y9gWBcMCgnkbMBy7HZyayhjzYaDQYi1HshG7Uf-5R2TRuNUwyGUAgmHPS4EHyBATty2sMhegMB4U6QTQQ"
       }
     ],
     "status_ok": true
