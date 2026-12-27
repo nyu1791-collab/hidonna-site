@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-27 16:38:10 JST",
+  "fetched_at": "2026-12-27 23:47:41 JST",
   "kick": {
-    "is_live": true,
-    "title": "小江戸まちっく天国をしてみるから見てて",
-    "viewers": 778,
-    "category": "Just Chatting",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 22091,
+    "followers": 22100,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2b5b5-1810-7178-9476-fa00f7bf116a",
+        "title": "川越なう、飲酒チェックする",
+        "date": "2026-12-27",
+        "duration": "6:54:36",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a2b5b5-1810-7178-9476-fa00f7bf116a",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2b5b5-1810-7178-9476-fa00f7bf116a/thumbnails/12438000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazDyOBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjViNS0xODEwLTcxNzgtOTQ3Ni1mYTAwZjdiZjExNmEvdGh1bWJuYWlscwahAG0xMjQzODAwMC5qcGVnGQE5gWNHRVRYQKd_4MmaEewdYXcvG-VDh2I3CMt4Ndu7use4KFmedUUx5dhpU3uiR5FEQ6gznGtbGRzG6JMKs_MvHJBK96VQ9vc"
+      },
       {
         "id": "01a2b310-65b0-76c6-9e18-3e80a1447767",
         "title": "ミステリーツアー心霊に行く",
@@ -29,29 +38,20 @@
         "category": "Just Chatting",
         "url": "https://kick.com/hidonna/videos/01a2a41d-7a48-72dc-941c-f54a51785ea9",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2a41d-7a48-72dc-941c-f54a51785ea9/thumbnails/6683000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaayxEUhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYTQxZC03YTQ4LTcyZGMtOTQxYy1mNTRhNTE3ODVlYTkvdGh1bWJuYWlscwahAGw2NjgzMDAwLmpwZWcZATmBY0dFVFhApuQu6Y9gWBcMCgnkbMBy7HZyayhjzYaDQYi1HshG7Uf-5R2TRuNUwyGUAgmHPS4EHyBATty2sMhegMB4U6QTQQ"
-      },
-      {
-        "id": "01a2a2c5-b660-744e-bd1a-9ceb5f86f40a",
-        "title": "紅白振り返り、高級ガチャをやるから見てて",
-        "date": "2026-12-23",
-        "duration": "6:08:57",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a2a2c5-b660-744e-bd1a-9ceb5f86f40a",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2a2c5-b660-744e-bd1a-9ceb5f86f40a/thumbnails/11068500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaaywOlhkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYTJjNS1iNjYwLTc0NGUtYmQxYS05Y2ViNWY4NmY0MGEvdGh1bWJuYWlscwahAG0xMTA2ODUwMC5qcGVnGQE5gWNHRVRYQOIYoRjNmFYfcMTbPDJW15aaIOucDkWZYkNpXRsNXzzl1fnfkkSwCFckZxATWnxegZbfYBNCIRXTVFjrlUjCYII"
       }
     ],
     "status_ok": true
   },
   "whowatch": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "thumbnail": "",
-    "followers": 58303,
+    "is_live": true,
+    "title": "UFOキャッチャーをやるから見てて",
+    "viewers": 1353,
+    "thumbnail": "https://archive-s3.whowatch.tv/uucuL2CO0aWN/ru5DqJkzhMwF/KdzTvGQsMeOG/composite/media/latest_thumbnail/640x352/thumb.jpg?s=KQV5CutnInjFbVeMF8ItBA&t=1798469255&",
+    "followers": 58346,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
-    "url": "https://whowatch.tv/profile/t:hid0nna",
+    "url": "https://whowatch.tv/viewer/78873120",
     "archives": [
       {
         "id": "77643976",
@@ -138,7 +138,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 38,
         "reposts": 4,
-        "views": 5234
+        "views": 5236
       },
       {
         "id": "2123338454012666358",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1165,
         "reposts": 69,
-        "views": 44873
+        "views": 44874
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6307
+        "views": 6309
       }
     ],
     "status_ok": true
@@ -168,27 +168,27 @@
     "channel_url": "https://www.youtube.com/channel/UCzc8gfCm5pMSkyj9bqHKieQ",
     "videos": [
       {
-        "id": "I7eLLRDpNFc",
-        "title": "ヒドンナお一人サスペンス劇場　エンドロールver.",
-        "published": "2026-07-09",
-        "url": "https://www.youtube.com/watch?v=I7eLLRDpNFc",
-        "thumbnail": "https://i.ytimg.com/vi/I7eLLRDpNFc/hqdefault.jpg"
+        "id": "Ip3gfALTJ9s",
+        "title": "【タイ旅行】至近距離の虎撮影＆逆転交渉で念願の象乗り！【ヒドンナ切り抜き】",
+        "published": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=Ip3gfALTJ9s",
+        "thumbnail": "https://i.ytimg.com/vi/Ip3gfALTJ9s/hqdefault.jpg"
       },
       {
-        "id": "7QR5TZdWfRQ",
-        "title": "エグプリフェス2026",
-        "published": "2026-06-21",
-        "url": "https://www.youtube.com/watch?v=7QR5TZdWfRQ",
-        "thumbnail": "https://i.ytimg.com/vi/7QR5TZdWfRQ/hqdefault.jpg"
+        "id": "cZI8x_0RaCM",
+        "title": "【タイ旅行】ピンク民族衣装で本気撮影＆超高層タワーのガラス床と宙吊りで大絶叫！【ヒドンナ切り抜き】",
+        "published": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=cZI8x_0RaCM",
+        "thumbnail": "https://i.ytimg.com/vi/cZI8x_0RaCM/hqdefault.jpg"
       },
       {
-        "id": "L5T0R9id454",
-        "title": "2016→2026 ヒドンナ配信10周年記念｜10年間の感謝を込めて",
-        "published": "2026-04-23",
-        "url": "https://www.youtube.com/watch?v=L5T0R9id454",
-        "thumbnail": "https://i.ytimg.com/vi/L5T0R9id454/hqdefault.jpg"
+        "id": "6cmg4CdkY5U",
+        "title": "【世界記録級】数時間かけて作った3m巨大ヘアで深夜エスカレーターに降臨した結末...！！",
+        "published": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=6cmg4CdkY5U",
+        "thumbnail": "https://i.ytimg.com/vi/6cmg4CdkY5U/hqdefault.jpg"
       }
     ],
-    "status_ok": false
+    "status_ok": true
   }
 }
