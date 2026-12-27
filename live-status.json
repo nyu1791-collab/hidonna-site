@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-27 23:47:41 JST",
+  "fetched_at": "2026-12-28 04:13:11 JST",
   "kick": {
-    "is_live": false,
-    "title": "",
-    "viewers": 0,
-    "category": "",
+    "is_live": true,
+    "title": "ねむこちゃんと一緒にイケメン狩り",
+    "viewers": 6958,
+    "category": "IRL",
     "thumbnail": "",
-    "followers": 22100,
+    "followers": 22139,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
@@ -43,15 +43,15 @@
     "status_ok": true
   },
   "whowatch": {
-    "is_live": true,
-    "title": "UFOキャッチャーをやるから見てて",
-    "viewers": 1353,
-    "thumbnail": "https://archive-s3.whowatch.tv/uucuL2CO0aWN/ru5DqJkzhMwF/KdzTvGQsMeOG/composite/media/latest_thumbnail/640x352/thumb.jpg?s=KQV5CutnInjFbVeMF8ItBA&t=1798469255&",
-    "followers": 58346,
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "thumbnail": "",
+    "followers": 58355,
     "name": "ヒドンナ@どやさ",
     "avatar": "https://img.whowatch.tv/user_files/1948697/profile_icon/1514520344865.jpeg",
     "bio": "東京都足立区在住。女装家です。",
-    "url": "https://whowatch.tv/viewer/78873120",
+    "url": "https://whowatch.tv/profile/t:hid0nna",
     "archives": [
       {
         "id": "77643976",
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1165,
         "reposts": 69,
-        "views": 44874
+        "views": 44876
       },
       {
         "id": "2123079187661803848",
