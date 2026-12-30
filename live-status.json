@@ -1,17 +1,26 @@
 {
-  "fetched_at": "2026-12-30 03:56:34 JST",
+  "fetched_at": "2026-12-30 09:05:35 JST",
   "kick": {
-    "is_live": true,
-    "title": "金は貸したくない！！炎上忘年会に行く",
-    "viewers": 4777,
-    "category": "IRL",
+    "is_live": false,
+    "title": "",
+    "viewers": 0,
+    "category": "",
     "thumbnail": "",
-    "followers": 22233,
+    "followers": 22249,
     "username": "HIDONNA",
     "avatar": "https://files.kick.com/images/user/59386947/profile_image/conversion/181b109a-f206-408e-b58d-416da2a600b6-fullsize.webp",
     "bio": "プロフィール\n女装配信者\n配信スケジュール\nKICK: 配信開始！主に深夜から朝方にかけて配信\n配信スタイル\n複数のプラットフォームで活動中の女装配信者。KICKでは夜更かし派の視聴者に向けて深夜・早朝の時間帯に配信を展開中。",
     "url": "https://kick.com/hidonna",
     "videos": [
+      {
+        "id": "01a2c216-b5f0-7bbe-862d-85a6a793911d",
+        "title": "金は貸したくない！！炎上忘年会に行く",
+        "date": "2026-12-29",
+        "duration": "7:26:34",
+        "category": "IRL",
+        "url": "https://kick.com/hidonna/videos/01a2c216-b5f0-7bbe-862d-85a6a793911d",
+        "thumbnail": "https://web.kick.com/api/v1/videos/01a2c216-b5f0-7bbe-862d-85a6a793911d/thumbnails/13397000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazQlIxkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYzIxNi1iNWYwLTdiYmUtODYyZC04NWE2YTc5MzkxMWQvdGh1bWJuYWlscwahAG0xMzM5NzAwMC5qcGVnGQE5gWNHRVRYQHa5DWwOMzG3f6j7e24b7nLK3IpYhSzAIujfr9KOcSoLtroT-3dCoYVDTHN5e5HIskVme5Y92fvS99wE-SQczgk"
+      },
       {
         "id": "01a2b81e-8690-752b-aeed-2279b6506e8b",
         "title": "ねむこちゃんと一緒にイケメン狩り",
@@ -29,15 +38,6 @@
         "category": "IRL",
         "url": "https://kick.com/hidonna/videos/01a2b5b5-1810-7178-9476-fa00f7bf116a",
         "thumbnail": "https://web.kick.com/api/v1/videos/01a2b5b5-1810-7178-9476-fa00f7bf116a/thumbnails/12438000.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWIqlAWhraWNrLnZvZANna2ljay5ndwYaazDyOBkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjViNS0xODEwLTcxNzgtOTQ3Ni1mYTAwZjdiZjExNmEvdGh1bWJuYWlscwahAG0xMjQzODAwMC5qcGVnGQE5gWNHRVRYQKd_4MmaEewdYXcvG-VDh2I3CMt4Ndu7use4KFmedUUx5dhpU3uiR5FEQ6gznGtbGRzG6JMKs_MvHJBK96VQ9vc"
-      },
-      {
-        "id": "01a2b310-65b0-76c6-9e18-3e80a1447767",
-        "title": "ミステリーツアー心霊に行く",
-        "date": "2026-12-27",
-        "duration": "5:05:53",
-        "category": "Just Chatting",
-        "url": "https://kick.com/hidonna/videos/01a2b310-65b0-76c6-9e18-3e80a1447767",
-        "thumbnail": "https://web.kick.com/api/v1/videos/01a2b310-65b0-76c6-9e18-3e80a1447767/thumbnails/9177500.jpeg?cwt=0oRDoQEmoQRYGnRodW1ibmFpbC1jYXQtcHJvZHVjdGlvbi0xWImlAWhraWNrLnZvZANna2ljay5ndwYaazArhRkBOKMBoQBsd2ViLmtpY2suY29tBaEAeD4vYXBpL3YxL3ZpZGVvcy8wMWEyYjMxMC02NWIwLTc2YzYtOWUxOC0zZTgwYTE0NDc3NjcvdGh1bWJuYWlscwahAGw5MTc3NTAwLmpwZWcZATmBY0dFVFhAJXVrnCJDrIR9vwiSHm8L6Db9IGbk2ewBFryyPahH6MOYozRN4n7h3WehImwFRT_xwS0xQln0ttxseWaR2Z02Vg"
       }
     ],
     "status_ok": true
@@ -148,7 +148,7 @@
         "image": "https://pbs.twimg.com/media/HXedEYOacAAnAU1.jpg?name=medium",
         "likes": 1165,
         "reposts": 69,
-        "views": 44885
+        "views": 44887
       },
       {
         "id": "2123079187661803848",
@@ -158,7 +158,7 @@
         "image": "https://pbs.twimg.com/card_img/2121317160681455616/LCQaAm6G?format=webp&name=medium",
         "likes": 29,
         "reposts": 4,
-        "views": 6314
+        "views": 6315
       }
     ],
     "status_ok": true
